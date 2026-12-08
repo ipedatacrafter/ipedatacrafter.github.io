@@ -12,7 +12,7 @@ window.SITE_CONFIG = {
 
   // Contact form delivery. Leave empty until you create a free form endpoint (e.g. https://formspree.io/f/xxxx).
   // While empty, the form validates the message and offers to copy it, and says plainly that it was not sent.
-  formEndpoint: "",
+  formEndpoint: "https://formspree.io/f/mnpvngqv",
 
   // Fetch live repository metadata (last update, stars) from the public GitHub API.
   // No token is used. If the request fails, the snapshot dates in projects.js are shown and labelled as such.
